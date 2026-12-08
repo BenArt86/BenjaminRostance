@@ -206,18 +206,26 @@ button:hover {
     margin-bottom: 22px;
 }
 
-.work-item a {
-    color: black;
+.work-item a,
+.work-item a:visited,
+.work-item a:hover,
+.work-item a:active {
+    color: #000;
     text-decoration: none;
 }
 
 .back-to-works {
+    display: block;
+    width: 100%;
     text-align: center;
-    margin: 50px 0 30px;
+    margin: 50px auto 30px;
 }
 
-.back-to-works a {
-    color: black;
+.back-to-works a,
+.back-to-works a:visited,
+.back-to-works a:hover,
+.back-to-works a:active {
+    color: #000;
     text-decoration: none;
     font-size: 14px;
 }
