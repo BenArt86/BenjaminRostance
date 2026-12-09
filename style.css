@@ -229,3 +229,14 @@ button:hover {
     text-decoration: none;
     font-size: 14px;
 }
+
+/* Artwork image caption */
+
+.artwork-caption {
+    text-align: right;
+    font-size: 12px;
+    font-style: italic;
+    color: #666;
+    margin: 6px 0 35px;
+    letter-spacing: 0.2px;
+}
