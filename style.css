@@ -1,9 +1,20 @@
+html {
+    overflow-y: scroll;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
 body {
     font-family: Arial, sans-serif;
     background: #ffffff;
     color: #000000;
     margin: 30px;
     line-height: 1.6;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 header {
@@ -33,6 +44,8 @@ nav {
     padding: 15px 0;
     margin: 0;
     border-bottom: 1px solid #ddd;
+    font-size: 16px;
+    line-height: 1.6;
 }
 
 /* Navigation list */
@@ -117,7 +130,7 @@ button:hover {
 
 .works-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 35px 20px;
     margin-top: 40px;
 }
