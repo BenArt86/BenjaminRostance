@@ -240,3 +240,7 @@ button:hover {
     margin: 6px 0 35px;
     letter-spacing: 0.2px;
 }
+
+.artwork-caption-centered {
+    text-align: center;
+}
